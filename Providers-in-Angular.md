@@ -19,3 +19,5 @@ Doing that makes the service available to that component & its descendants, no o
 Services are singleton, within the scope on an injector => means that if a service is to be used eg. in users module then at most one instance of it, will be created at that time & used. More than 1 not possible.
 
 ![image](https://user-images.githubusercontent.com/40358458/227919010-636c5558-b12e-4640-ad92-7972f6834afc.png)
+
+
