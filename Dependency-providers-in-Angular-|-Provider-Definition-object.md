@@ -16,7 +16,7 @@ According to the angular docs, let's get familiar with the 2 syntaxes -
      
 The article is about, "Provider Definition object", so let's explore these one by one -
 
-1. useClass => Use this, when you want to use an alternative similar service & implementations. 
+1. Class providers - "useClass" => Use this, when you want to use an alternative similar service & implementations. 
 
     ![image](https://user-images.githubusercontent.com/40358458/229126765-164396b4-d9c1-48a4-b696-055692a4f055.png)
 
@@ -36,6 +36,18 @@ The article is about, "Provider Definition object", so let's explore these one b
 
       here, we're using useClass for Test service 2, so now we're telling angular that whenever we're asking for the service Test Service, we want to use 
       a different service instead. _**Quite surprising, isn't it? This is how angular can surprise u in many ways !! **_
+
+2. Alias providers - "useExisting" => 
+
+   ![image](https://user-images.githubusercontent.com/40358458/229131851-e27e8c02-850a-4014-b118-c9be0c5912ed.png)
+
+   
+   ![image](https://user-images.githubusercontent.com/40358458/229131955-d0fe11ba-ff5c-42ac-9c2f-e52b49e04858.png)
+
+   ![image](https://user-images.githubusercontent.com/40358458/229132086-036523f0-b372-40dc-b518-ad1e72cded62.png)
+
+
+
 
 
 
