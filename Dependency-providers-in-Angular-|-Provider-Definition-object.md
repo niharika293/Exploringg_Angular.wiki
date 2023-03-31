@@ -1,0 +1,32 @@
+https://offering.solutions/blog/articles/2018/08/17/using-useclass-usefactory-usevalue-useexisting-with-treeshakeable-providers-in-angular/
+
+Dependency providers tell us on how to use a dependency.
+
+According to the angular docs, let's get familiar with the 2 syntaxes -
+
+1. **providers: [Logger] ** => The *Logger* class provides a *Logger* instance. This syntax is basically a shorthand expression, It gets expanded into a *provider* configuration, defined by the "Provider" interface [refer to point 2]. 
+
+2. **[{ provide: Logger, useClass: Logger }]** => This is the expanded  syntax, It is a full provider object.
+
+   - Above is an object literal with 2 properties : 
+
+     1. "provide" - acts as a key to find the dependency value & configuring into the injector.
+     2. "provider definition object" - tells the injector how to create the dependency value. It can be one of these - useClass, useExisting, useFactory, 
+         useValue.
+     
+The article is about, "Provider Definition object", so let's explore these one by one -
+
+1. useClass => Use this, when you want to use an alternative similar service & implementations. 
+
+![image](https://user-images.githubusercontent.com/40358458/229126765-164396b4-d9c1-48a4-b696-055692a4f055.png)
+
+- this can also be used in the context where we have 2 same services, having same methods & one of them may also contain alternative / substitutional 
+ approach towards any logic / operation / more enhancement or emulated features / has more improvisation  for eg - 
+    Service A - Method - Logger(), prints - "i am logger"
+    Service B - Method - Better_Logger(), prints - "i am better logger"
+    Service C - Method - Even_Better_Logger(), prints - "i am even better logger"
+
+
+
+
+ 
