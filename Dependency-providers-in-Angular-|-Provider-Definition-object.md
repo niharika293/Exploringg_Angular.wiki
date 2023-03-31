@@ -22,9 +22,9 @@ The article is about, "Provider Definition object", so let's explore these one b
 
 - this can also be used in the context where we have 2 same services, having same methods & one of them may also contain alternative / substitutional 
  approach towards any logic / operation / more enhancement or emulated features / has more improvisation  for eg - <br/>
-    Service A - Method - Logger(), prints - "i am logger"
-    Service B - Method - Better_Logger(), prints - "i am better logger"
-    Service C - Method - Even_Better_Logger(), prints - "i am even better logger"
+    Service A - Method - Logger(), prints - "i am logger" <br/> 
+    Service B - Method - Better_Logger(), prints - "i am better logger"  <br/> 
+    Service C - Method - Even_Better_Logger(), prints - "i am even better logger"  <br/> 
 
 
 
