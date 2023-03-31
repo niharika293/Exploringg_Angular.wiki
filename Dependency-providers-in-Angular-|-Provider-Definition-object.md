@@ -48,6 +48,10 @@ The article is about, "Provider Definition object", so let's explore these one b
 
    doubt here - https://stackoverflow.com/questions/38420933/angular-2-useexisting-providers
 
+   http://www.sahosofttutorials.com/Course/Angular7/142/
+
+   Here, in this eg - useClass would also do the same, then what's the purpose for useExisting. ??
+
 
 
 
