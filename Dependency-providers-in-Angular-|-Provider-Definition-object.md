@@ -46,6 +46,8 @@ The article is about, "Provider Definition object", so let's explore these one b
 
    ![image](https://user-images.githubusercontent.com/40358458/229132086-036523f0-b372-40dc-b518-ad1e72cded62.png)
 
+   doubt here - https://stackoverflow.com/questions/38420933/angular-2-useexisting-providers
+
 
 
 
