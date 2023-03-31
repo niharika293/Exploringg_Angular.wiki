@@ -18,23 +18,24 @@ The article is about, "Provider Definition object", so let's explore these one b
 
 1. useClass => Use this, when you want to use an alternative similar service & implementations. 
 
-![image](https://user-images.githubusercontent.com/40358458/229126765-164396b4-d9c1-48a4-b696-055692a4f055.png)
+    ![image](https://user-images.githubusercontent.com/40358458/229126765-164396b4-d9c1-48a4-b696-055692a4f055.png)
 
-- this can also be used in the context where we have 2 same services, having same methods & one of them may also contain alternative / substitutional 
- approach towards any logic / operation / more enhancement or emulated features / has more improvisation  for eg - <br/>
-    Service A - Method - Logger(), prints - "i am logger" <br/> 
-    Service B - Method - Better_Logger(), prints - "i am better logger"  <br/> 
-    Service C - Method - Even_Better_Logger(), prints - "i am even better logger"  <br/> 
+    - this can also be used in the context where we have 2 same services, having same methods & one of them may also contain alternative / substitutional 
+      approach towards any logic / operation / more enhancement or emulated features / has more improvisation  for eg - <br/>
+       Service A - Method - Logger(), prints - "i am logger" <br/> 
+       Service B - Method - Better_Logger(), prints - "i am better logger"  <br/> 
+       Service C - Method - Even_Better_Logger(), prints - "i am even better logger"  <br/> 
 
-![image](https://user-images.githubusercontent.com/40358458/229127960-e72105c3-e294-41c4-8917-a2404d714b10.png)
+     ![image](https://user-images.githubusercontent.com/40358458/229127960-e72105c3-e294-41c4-8917-a2404d714b10.png)
 
-This means that whenever the "Logger" dependency is requested, "Even-Better" class would be instantiated instead. 
+     This means that whenever the "Logger" dependency is requested, "Even-Better" class would be instantiated instead. 
 
-Another example - 
+     Another example - 
 
-![image](https://user-images.githubusercontent.com/40358458/229128488-b25b171d-ee1f-4558-9f85-5a4493e9de59.png)
+     ![image](https://user-images.githubusercontent.com/40358458/229128488-b25b171d-ee1f-4558-9f85-5a4493e9de59.png)
 
-here, we're using useClass for Test service 2, so now we're telling angular that whenever we're asking for the service Test Service, we want to use a different service instead. _**Quite surprising, isn't it? This is how angular can surprise u in many ways !! **_
+      here, we're using useClass for Test service 2, so now we're telling angular that whenever we're asking for the service Test Service, we want to use 
+      a different service instead. _**Quite surprising, isn't it? This is how angular can surprise u in many ways !! **_
 
 
 
