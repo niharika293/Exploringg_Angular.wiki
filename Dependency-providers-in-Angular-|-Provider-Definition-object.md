@@ -52,6 +52,13 @@ The article is about, "Provider Definition object", so let's explore these one b
 
    Here, in this eg - useClass would also do the same, then what's the purpose for useExisting. ??
 
+   
+  ![image](https://user-images.githubusercontent.com/40358458/232698615-9e75093c-8996-45ff-bc58-b17a92546f6c.png)
+
+  Here, useExisting would only use the existing instance of the provider, instead of creating a new one! That's the huge diff b/w **useClass & 
+  useExisting.**
+
+
 
 
 
