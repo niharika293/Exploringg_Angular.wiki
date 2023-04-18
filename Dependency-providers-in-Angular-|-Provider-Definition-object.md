@@ -1,5 +1,8 @@
 https://offering.solutions/blog/articles/2018/08/17/using-useclass-usefactory-usevalue-useexisting-with-treeshakeable-providers-in-angular/
 
+https://www.tektutorialshub.com/angular/angular-providers/
+
+
 Dependency providers tell us on how to use a dependency.
 
 According to the angular docs, let's get familiar with the 2 syntaxes -
@@ -53,11 +56,41 @@ The article is about, "Provider Definition object", so let's explore these one b
    Here, in this eg - useClass would also do the same, then what's the purpose for useExisting. ??
 
    
-  ![image](https://user-images.githubusercontent.com/40358458/232698615-9e75093c-8996-45ff-bc58-b17a92546f6c.png)
+   ![image](https://user-images.githubusercontent.com/40358458/232698615-9e75093c-8996-45ff-bc58-b17a92546f6c.png)
 
-  Here, useExisting would only use the existing instance of the provider, instead of creating a new one! That's the huge diff b/w **useClass & 
-  useExisting.**
+    Here, useExisting would only use the existing instance of the provider, instead of creating a new one! That's the huge diff b/w **useClass & 
+    useExisting.**
 
+3. Factory providers - "useFactory" => expects us to provide a function. It invokes the function and injects the returned value. 
+   Use case - Determine whether to call Service A or Service B based upon a flag - eg. whether the customers are premium, then land them to a different 
+   UI / load different set of services. All this happens at runtime, when dependencies are loaded & thus the methods are invoked. 
+
+   Optional arguments can also be added to the factory function using the deps array, which specifies How to inject the arguments. 
+
+   Note - "We usually use the useFactory when we want to return an object based on a certain condition."
+
+   
+   ![image](https://user-images.githubusercontent.com/40358458/232703123-863a2583-88fc-4284-945f-7a11e1c06af3.png)
+
+4. Value provider - "useValue" 
+
+   Use - For using a  fixed value with a DI token.
+   Examples -  to provide runtime configuration constants such as website base addresses and feature flags. 
+   https://stackblitz.com/edit/angular-providers-usevalue-example1?file=src%2Fapp%2Fapp.module.ts
+   
+  Whatever we provide in the module -> providers, we can use that in our classes by using @Inject() syntax.
+  ![image](https://user-images.githubusercontent.com/40358458/232705625-9e15f974-cc04-4ebb-904d-63a86c7b0f9a.png)
+  
+  ![image](https://user-images.githubusercontent.com/40358458/232705948-2cb104d5-8fa2-499e-903d-09d809ae189c.png)
+
+  
+  
+
+
+
+ 
+
+   
 
 
 
