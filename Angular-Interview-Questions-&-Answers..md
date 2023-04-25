@@ -44,6 +44,31 @@ eg- for new project - ng new, new component - ng g c, serve a project - ng s --o
 Doubt - Community project means open source ?? 
 Need of Ivy?? And, default angular engine? 
 
+tree shaking? 
+
+12. rendering engine -  
+
+https://www.educative.io/answers/what-is-ivy-in-angular
+
+S/W or program inside a browser; parses & transforms HTML & CSS code so that browser can display it.
+
+![image](https://user-images.githubusercontent.com/40358458/234272662-5636cc5e-033b-4a51-8307-7baf89290550.png)
+
+Angular rendering engine - Need => since, browsers can't render HTML, CSS coming directly from the angular, since they may not be pure as in they're present in the form of components.
+
+![image](https://user-images.githubusercontent.com/40358458/234273494-45e317a9-dda7-4bd7-a130-0421dacae81c.png)
+
+![image](https://user-images.githubusercontent.com/40358458/234273542-a0762652-67bb-4bba-bfdf-07e5dd8dda37.png)
+
+Benefits of Ivy -
+
+- AOT (Ahead of time) Compilation =>  means compilation of app before it goes to runtime envt. like browser , [pre-compilation] => saves time => Quick. 
+
+- Smaller Bundle size - bundle size = ammt. of code browser downloads to load your app, Ivy downsizes it by tree shaking & AOT. 
+
+- Speed more - SInce, smaller bundle sizes. 
+
+
 
 
 
