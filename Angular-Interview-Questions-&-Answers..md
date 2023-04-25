@@ -33,6 +33,19 @@ Command line interface where we can run commands to build & customize our angula
 
 eg- for new project - ng new, new component - ng g c, serve a project - ng s --o --port 5400
 
+9. Typescript - superset of JavaScript built in need to strictly define types of variables etc in the beginning & keep following the rules for that, so that at the runtime, we can avoid type errors & unexpected code results. It saves a lot of time as compared to JS. 
+
+- Microsoft based. Current version - ?
+
+10. Angular universal - Server side rendering module for angular apps in various scenarios. Community driven project ; avl under @angular/platform-server-package. Integrated with angular CLI. 
+
+11. Angular ivy - new rendering engine for angular. From Angular 8, preview version can be opted. 
+
+Doubt - Community project means open source ?? 
+Need of Ivy?? And, default angular engine? 
+
+
+
 
 
 
