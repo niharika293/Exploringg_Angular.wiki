@@ -121,6 +121,18 @@ https://indepth.dev/posts/1299/using-angular-in-the-right-way-template-syntax
 
 25. Disable prefix - ng g c component-name --prefix = false.
 
+26. How to optimize an angular app? 
+
+ * Lazy Loading. * Avoid unnecessary imports * AOT Compilation *remove / avoid  unnecessary 3rd party libraries * App- Bundles, uglified, tree shaking is done.
+
+27. ngZone - Angular dependencies which provides a mechanism, called zones for handling async activities in the browser - setTimeOut, setInterval, promises, changeDetection etc.
+
+![image](https://user-images.githubusercontent.com/40358458/234292986-c53eb674-c64c-4606-a42b-7f3f3d2f0030.png)
+
+Already comes as a part of angular CLI.
+
+28.  
+
 
 
 
