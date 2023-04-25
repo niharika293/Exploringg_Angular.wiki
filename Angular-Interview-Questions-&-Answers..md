@@ -60,13 +60,25 @@ Angular rendering engine - Need => since, browsers can't render HTML, CSS coming
 
 ![image](https://user-images.githubusercontent.com/40358458/234273542-a0762652-67bb-4bba-bfdf-07e5dd8dda37.png)
 
-Benefits of Ivy -
+#Benefits of Ivy -
 
 - AOT (Ahead of time) Compilation =>  means compilation of app before it goes to runtime envt. like browser , [pre-compilation] => saves time => Quick. 
 
 - Smaller Bundle size - bundle size = ammt. of code browser downloads to load your app, Ivy downsizes it by tree shaking & AOT. 
 
 - Speed more - SInce, smaller bundle sizes. 
+
+#Before Ivy - previously used engine - "view engine"
+
+Disadvantage of view engine - It had JIT (just in time) compilation => means, Browser downloads the compiler & hence builds the app, Hence - inefficient, slower, burdened.
+
+![image](https://user-images.githubusercontent.com/40358458/234275258-f8cbe1a4-db22-41a1-b385-485a5b3e2283.png)
+
+enableIvy - false - when u don't need it. 
+![image](https://user-images.githubusercontent.com/40358458/234275434-49777c8b-1f5a-492a-a16f-43630012aae0.png)
+ 
+
+
 
 
 
