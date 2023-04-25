@@ -77,6 +77,55 @@ Disadvantage of view engine - It had JIT (just in time) compilation => means, Br
 enableIvy - false - when u don't need it. 
 ![image](https://user-images.githubusercontent.com/40358458/234275434-49777c8b-1f5a-492a-a16f-43630012aae0.png)
  
+13. Bazel tool - massively used build & test tool by Google, keeps track of dependencies b/w diff. packages & build targets. 
+
+![image](https://user-images.githubusercontent.com/40358458/234278716-634d53a8-8039-44e3-8d74-f5332ebd2997.png)
+
+14. Default port - 4200. ng serve --port=500. to change. 
+
+15. Default testing F/Ws - Jasmine = unit tests, Karma = test runner & execution, protractor - E2E test scripts. Every component has spec.ts file - it's written in jasmine, to run we use karma. For E2E, there's a folder in our project directory called e2e folder where in there;s another spec.ts file - that's protractor.
+
+16. package.json => track of all the downloaded packages in the project, details of the project, F/ws used, dependencies, dev dependencies, their versions etc. 
+
+17. Commands to run tests - 
+    * ng test = for unit tests
+    * ng e2e = for e2e tests.
+
+doubt - Diff b/w running angular testing in jasmine / karma etc vs doing it in the ng serve when the project gets saved & compiled automatically. Need for the testing F/w? 
+
+18. How to update angular apps? => ng update @angular/cli @angular/core
+
+19. Transpiling - during the build, internal conversion of TS code to JS. 
+
+20. CLI version & Angular version + all the dev dependencies & their versions - ng --version. 
+
+21. Linting => process to check whether your code is syntactically correct / code quality , has no errors wrt the typescript. ng lint.
+
+22. window height & width - window object - avl. globally across all the components , no need to inject anything anywhere. use - window.height, window.width. 
+
+23. Where & how do u unsubscribe the observables? 
+
+=> in ngOnDestroy() - use subscription.unsubscribe(). All the unused services / subscriptions shud be destroyed here. 
+
+24. call a method of service directly in template -
+
+serviceName.method();
+![image](https://user-images.githubusercontent.com/40358458/234286798-254bbf7b-3afe-44dc-957e-828d940b39d6.png)
+
+https://plainenglish.io/blog/angular-dont-call-a-function-inside-the-template-anymore 
+
+doubt here. 
+
+https://www.reddit.com/r/Angular2/comments/6vvjb6/direct_reference_of_service_instance_in_template/
+https://indepth.dev/posts/1299/using-angular-in-the-right-way-template-syntax
+
+25. Disable prefix - ng g c component-name --prefix = false.
+
+
+
+
+
+
 
 
 
