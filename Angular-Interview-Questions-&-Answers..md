@@ -1,6 +1,7 @@
 https://www.youtube.com/watch?v=qt8bB84PnQs&list=PLp50dWW_m40VPvdJ7ph1CU8xnQkppnSAE&index=1
 
 ![image](https://user-images.githubusercontent.com/40358458/233285424-fbd07400-5f0f-40fa-92af-a687aa8b6e92.png)
+<Part 1 & Part -2 Foundations>
 
 Q.1 What is Angular?
 Ans. Open Source, FE F/W, developed & Miantained by google. Typescript based. Exciting inbuilt features - components, pipes, stylings, services etc. 
@@ -131,7 +132,43 @@ https://indepth.dev/posts/1299/using-angular-in-the-right-way-template-syntax
 
 Already comes as a part of angular CLI.
 
-28.  
+<Part- 3 : Modules & components> 
+
+28. Modules - Logical parts / boundaries of our app. eg - users, promotions, dashboard. 1 app -> divided many diff. modules to separate functionality of different features etc. Multiple developers can work accordingly, helps in better code separation.
+
+@NgModule - Decorator that's used to create diff. modules. 
+
+![image](https://user-images.githubusercontent.com/40358458/234559082-3b907f38-04ac-4a70-8ed7-7f3848079956.png)
+
+It has generally 3 or 4 options - 
+
+![image](https://user-images.githubusercontent.com/40358458/234559617-ff5d5021-df18-426e-b35a-431da61c46b8.png)
+
+- Imports - for other dependent modules. BrowserModule - used in app module, used by default for any web based angular app to run our app in the web.
+- Declarations - define components to be loaded in that module.
+- bootstrap option - tells angular which component to be loaded first or bootstrapped in the angular app. 
+- providers - property /metadata is avl in the @ngModule() decorator & @component() decorator, used to configure the provider. All the services to be used are injected here. 
+
+![image](https://user-images.githubusercontent.com/40358458/234564411-d6c2d4df-5c7e-4be5-9c73-1d368ca4c28c.png)
+
+![image](https://user-images.githubusercontent.com/40358458/234564797-e24cd5b4-918e-482f-962f-cffe14222be2.png)
+
+using providers in @ngModule decorator - will be avl. across all the components of that module.
+
+Merit =>  only 1 instance of that service is created {Singleton }  & will be shared across everywhere.
+
+Demerit => if the service is not in use, then also it'll be loaded. for eg - if we try to incorporate payments service in our e-commerce app, then it won't be used maximum times, as not every user who visits the  website may purchase our products, some may even add to cart & leave or perform diff. actions otherwise. 
+
+Component level - Merit => However, if payments service gets used in payments-component, then better & performance will be improvised, as the user who's making the payment gets to have the instance of the payments service contrary to every other user. 
+
+Demerit => For every component where the service has been declared, new instance will be created even when it's not being utilized. 
+
+Smaller the modules - easier to maintain!
+
+
+
+
+
 
 
 
