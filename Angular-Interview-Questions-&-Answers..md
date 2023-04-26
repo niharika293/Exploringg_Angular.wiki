@@ -136,7 +136,7 @@ Already comes as a part of angular CLI.
 
 28. Modules - Logical parts / boundaries of our app. eg - users, promotions, dashboard. 1 app -> divided many diff. modules to separate functionality of different features etc. Multiple developers can work accordingly, helps in better code separation.
 
-@NgModule - Decorator that's used to create diff. modules. 
+@NgModule - Decorator that comes up whenever we create diff. modules. 
 
 ![image](https://user-images.githubusercontent.com/40358458/234559082-3b907f38-04ac-4a70-8ed7-7f3848079956.png)
 
@@ -165,7 +165,34 @@ Demerit => For every component where the service has been declared, new instance
 
 Smaller the modules - easier to maintain!
 
+29. default  Bundling manager / module bundler in angular apps. = Webpack [builds the app, compiles & serves to us}
 
+Other tools - Gulp ,Grunt, babel.
+
+30. ngModule - specifies how the application parts are linked to each other, every app - at least 1 ngModule to bootstrap the app, inside app-module. Without ngModule, app not possible, hence we need at least 1 ngmodule.
+
+31. Metadata for ngModule - 
+![image](https://user-images.githubusercontent.com/40358458/234581434-9a0f3e5c-82c4-43b4-aedf-e628d429cf70.png)
+
+
+imports, bootstrap, providers, declarations, exports. 
+
+32. create new module - ng g module <module-name>
+
+33. exporting a component from module makes it available across other modules which might wanna use them.
+![image](https://user-images.githubusercontent.com/40358458/234582329-82a29c3f-104b-4050-86da-4525be764de6.png)
+
+34. Adding new module in a module - include in imports array, use => dependency on other modules to be used across within the components.
+
+35. Components - building blocks of angular app, It consists of - html, ts, css, spec.ts everything that u need to start developing your app & even customise it & make it large!
+
+- subset of directives. Unlike directives, each component is linked to only 1 template. In directive, you make a directive & can be used in many templates. 
+
+![image](https://user-images.githubusercontent.com/40358458/234585428-72bfc2f4-4bf4-411f-be02-a35328ad84d1.png)
+
+![image](https://user-images.githubusercontent.com/40358458/234585559-329523c7-2388-42a8-8716-baabaffbcf47.png)
+
+36. Component structure & building blocks - 14:17
 
 
 
