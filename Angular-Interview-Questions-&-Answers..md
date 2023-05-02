@@ -192,7 +192,55 @@ imports, bootstrap, providers, declarations, exports.
 
 ![image](https://user-images.githubusercontent.com/40358458/234585559-329523c7-2388-42a8-8716-baabaffbcf47.png)
 
-36. Component structure & building blocks - 14:17
+36. Component structure & building blocks - 
+
+- selector => name of HTML to be bounded with the logical component. 
+- template or templateURL => inline string / link to external HTML template or view.
+- styles - for CSS , can be inline string as well or styleURL - link to external CSS file.
+- directives - link to external directive to be used in the component.
+- providers - to pass the services. 
+
+   **DOUBT - component - declare service inside provider vs importing & creating an instance in the constructor. **
+![image](https://user-images.githubusercontent.com/40358458/235662525-df2b3309-e7fe-463f-a68d-d58feaafe1f0.png)
+
+- template & selector - both need to be single. 
+
+37. Can components be nested? 
+
+yes, 
+
+![image](https://user-images.githubusercontent.com/40358458/235663092-01762224-0c90-4dc2-9690-72107ec082af.png)
+
+38. @Component decorator - constituents of components are defined, created when we create a component using ng g c in angular CLI. 
+
+![image](https://user-images.githubusercontent.com/40358458/235663526-335adfd8-13f4-41cf-b478-287606d2b815.png)
+
+39. Generate new component - ng g c <component-name>
+
+40. Every angular app has atleast 1 component - default - app.component. Without which, no development possible.
+
+41. Angular component lifecycle - 
+
+![image](https://user-images.githubusercontent.com/40358458/235667931-f74ad6f6-19ee-4569-94d1-b22041ed7aa9.png)
+
+1. ngOnInit - called only once. eg - laoded initially ; get response from API to show some data.
+2. ngOnChanges - called even before ngOnInit. 
+3. ngOndestroy - unsubscribe from services , observables
+
+42. Diff. b/w constructor & ngOnInit.
+
+Constructor => called first before ngOnInit, comes default with Typescript. The work done in ngOnInit , can be performed here as wel, but angular suggests / or it's preferred to do all angular related bindings in ngOnInit. Here, we can initialize the DI / services but actually what's to be donw with them may be defined in ngOnInit or other methods as per the needs of our app. 
+
+@Input() values aren't accessible in the constructor. 
+
+ngOnInit - Angular F/W lifecycle hook, especially deisgned to do all  the angular related bindings & call / define methods whenever the component gets loaded. 
+
+![image](https://user-images.githubusercontent.com/40358458/235671643-eff7b0fa-729a-4997-b98f-08a5a453aa8d.png)
+
+43. Add condition to ngClass - <p [ngClass]={'show-vertical':isVertical, 'show-horizontal' : !(isVertical)} ; Binds a class / specific style on runtime. 
+
+44. 
+
 
 
 
