@@ -223,9 +223,17 @@ yes,
 
 ![image](https://user-images.githubusercontent.com/40358458/235667931-f74ad6f6-19ee-4569-94d1-b22041ed7aa9.png)
 
-1. ngOnInit - called only once. eg - laoded initially ; get response from API to show some data.
-2. ngOnChanges - called even before ngOnInit. 
+1. ngOnInit - called only once. eg - laoded initially ; get response from API to show some data. {Initialization & setting up the input properties}
+2. ngOnChanges - called even before ngOnInit. Whenever @Input() object gets changed, called. Simplechanges object -> captures both old & current values of the input values. Gets called often, avoid putting heavy logic here as performance hamper.
 3. ngOndestroy - unsubscribe from services , observables
+4.ngDoCheck - Handles changes that angular can't detect on it's own. Mostly used for => custom change detetction. called everytime whenver detetctChanges() is called using chaneDetetctorRef. Refrain from using both ngOnchanges & ngDocheck() for the same Input as they both may trigger the opertaions being performed on it, as ngOnchanges - called by default & ngDocheck after ngOnchanges {custom detection}.
+called after every change detetcion in ngOnChanges & after first time of ngOnInit. Avoid heavy logic here. 
+5. ngAfterContentInit - When importing HTML content from outside the component, & inserting it in the current component. Use case - <ng-content> HTML tag & @ContentChild component. Called once after the first ngDocheck. 
+6. ngAfterContentChecked - executes after angular cheks the content being projected in the current component. Called after ngAfterContentInit & ngDocheck, Avoid heavy logic. 
+7. ngAfterViewInit - called when angular initializes the component's views & subsequent children views. Called once after the first ngAfterContentChecked. First time access to @viewChild is granted from here.
+8. ngAfterViewChecked - after initialisation - checking, so called after ngAfterviewInit 7 ngAfterContentchecked.
+
+https://smallbatchdevs.com/posts/angular-lifecycle-hooks
 
 42. Diff. b/w constructor & ngOnInit.
 
