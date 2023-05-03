@@ -225,7 +225,7 @@ yes,
 
 1. ngOnInit - called only once. eg - laoded initially ; get response from API to show some data. {Initialization & setting up the input properties}
 2. ngOnChanges - called even before ngOnInit. Whenever @Input() object gets changed, called. Simplechanges object -> captures both old & current values of the input values. Gets called often, avoid putting heavy logic here as performance hamper.
-3. ngOndestroy - unsubscribe from services , observables
+3. ngOndestroy - unsubscribe from services , observables. <br> 
 4.ngDoCheck - Handles changes that angular can't detect on it's own. Mostly used for => custom change detetction. called everytime whenver detetctChanges() is called using chaneDetetctorRef. Refrain from using both ngOnchanges & ngDocheck() for the same Input as they both may trigger the opertaions being performed on it, as ngOnchanges - called by default & ngDocheck after ngOnchanges {custom detection}.
 called after every change detetcion in ngOnChanges & after first time of ngOnInit. Avoid heavy logic here. 
 5. ngAfterContentInit - When importing HTML content from outside the component, & inserting it in the current component. Use case - <ng-content> HTML tag & @ContentChild component. Called once after the first ngDocheck. 
@@ -233,7 +233,25 @@ called after every change detetcion in ngOnChanges & after first time of ngOnIni
 7. ngAfterViewInit - called when angular initializes the component's views & subsequent children views. Called once after the first ngAfterContentChecked. First time access to @viewChild is granted from here.
 8. ngAfterViewChecked - after initialisation - checking, so called after ngAfterviewInit 7 ngAfterContentchecked.
 
+Snippet when both parent & child are there - 
+
+![image](https://user-images.githubusercontent.com/40358458/235915344-6a7097ac-6f6f-489b-995b-68ef92c80675.png)
+
+Snippet when only child is there - 
+
+![image](https://user-images.githubusercontent.com/40358458/235926183-047c6ba8-c0eb-4712-b853-c23264aee452.png)
+
+When doing change in input variable from child component, ngOnChanges won't get fired up, in turn ngDoCheck() will run as it's more sort of a custom & additional change detection. 
+
+In order to run ngOnChanges, you need to trigger the change from parent component, as the input property is originating from there itself, hence, triggering the change in parent, will cause the ngOnChanges() in child to run. Even when the parent doesn't have any ngOnChanges() method of it's own, yet triggering any change on the input may call ngOnChanges() - default change detection in child. 
+
+![image](https://user-images.githubusercontent.com/40358458/235927900-5f492c7e-e2ca-4155-bef9-8bff4047722b.png)
+
+![image](https://user-images.githubusercontent.com/40358458/235928022-bdc8f77f-6424-4a26-82a1-4d5242b0d0c8.png)
+
+
 https://smallbatchdevs.com/posts/angular-lifecycle-hooks
+https://www.stackchief.com/blog/ngOnChanges%20Example%20%7C%20Angular
 
 42. Diff. b/w constructor & ngOnInit.
 
