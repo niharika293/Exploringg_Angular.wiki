@@ -22,3 +22,19 @@ In the inspector, you can see the ngContent and the selector being rendered.
 ![image](https://user-images.githubusercontent.com/40358458/236190179-ff0bccd8-6699-4f7b-8cb5-e2bd1e166218.png)
 
 
+Conditional slot - 
+
+1. app-component - We define our content in the ng-template to be projected in the content-projection component. 
+
+![image](https://user-images.githubusercontent.com/40358458/236194854-b99474f2-e63c-4ec9-8d5c-b6da51f569ac.png)
+
+2. capture the projected content in the content-projection component. 
+
+![image](https://user-images.githubusercontent.com/40358458/236195107-f13829a0-b4b2-4906-a93f-a2b6a447be99.png)
+
+3. Display the projected content in the view. ngIf can be removed but is used only to represent the conditional flow. 
+
+![image](https://user-images.githubusercontent.com/40358458/236195218-2c2377c3-69e3-490d-af4c-12a60d1d3637.png)
+
+
+
