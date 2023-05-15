@@ -31,6 +31,50 @@ If we fire an event in the last level forgotPassword component then change detec
 
 Every component is checked on the basis of the updation of the data model in this case, if yes, then angular re-renders the view.
 
+Benefits => Unidirectional approach makes sure that the view can't be updated once it's composed. So, inconsistencies with the app are avoided. In order to update the view, the whole change detection needs to be run again, with this approach.
+
+Drawbacks => Time consuming, if your app is quite large then having too many components will be checked in the hierarchy again & again , hence the performance of the app is impacted. 
+
+-onPush Strategy - emphasize on *Immutability* ; means wherever it's used in whichever components, those components will be checked only on certain basis i.e. when the object reference gets changed instead of the changes in data only ; & hence we can avoid change detection everytime. The app's performance can also be boosted accordingly. 
+
+Usage - Declare in the @Component selector =>  changeDetetction - changeDetetctionStrategy.OnPush !
+
+In onPush, change detetction will only happen under the following circumstances -
+
+1. Change in input reference
+
+- In default strategy, the change detection always runs whenever there's a change in the @Input element, but with onPush, the change detection runs only when there's a change in the reference of the Input object , i.e when immutability is properly followed. 
+
+- Avoid array.push() methods here, as the onPush Change detection won't detect any changes. instead use spread operators to create a new reference of the array. 
+
+2. Event from component or one of it's children.
+
+- With onPush, every time an event is fired from a component or it's child, change detection will always run for all the components in the component tree. 
+
+- But, in the case of following scenarios, change detection won't be run -
+ - setTimeout, setInterval, promises, any subscription made to the observable.
+3. Async pipe from the template - emitting new value.
+
+- The async pipe internally calls markForCheck() which is responsible for the change detection triggers.
+
+4. Manual change detection. 
+
+- When to use manual change detection? => When u use onPush Strategy & you don't want to follow immutability & keep wanting to mutate your data, then comes in the picture - "MANUAL CHANGE DETECTION"! 
+
+- For example - you may not want to use spread operators, or u still want to have observables in your code. But OnPush strategy won't detect any changes here, right? So, what you can do is to just invoke manual change detection. 
+
+- Ways to detect manual change detection -
+ - detetctChanges() => Create an instance of the changedetetctorRef in your constructor & call detetctChanges(). This will invoke change detection on it's views & children. 
+
+ - ApplicationRef.tick() => triggers change detection for every component in the component tree. 
+
+ - 
+
+
+
+
+ 
+
 
 
 
