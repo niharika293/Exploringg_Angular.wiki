@@ -79,9 +79,37 @@ here, add action event is being fired up from parent component to child, and sin
 
 ![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/59d4828c-db7f-454e-b46e-abb7d885f561)
 
-Now, let's change the change detection strategy to On push. 
+Now, let's change the change detection strategy to On push in the child component. 
 
 ![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/2e657543-69f0-4398-bed2-89b4552b1c17)
+
+Upon firing the same event from the parent, still the child's view not getting rendered with the new action.
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/d9140daa-82dd-48e4-8889-d42e99ca85a8)
+
+Even though, on the console we can see that the list is getting updated with the new action. 
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/79ec3ac1-66c7-4436-ac2a-a4e87e64bd74)
+
+Reason is we're using .push() method to mutate the data & not changing the reference of the input object, We're not following immutability. 
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/4ba58792-7f1b-4623-98e0-b8c281736104)
+
+Now, the changes are visible, because we've followed immutability!
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/4aa96879-8d1a-440a-bfc0-e21dcec577e8)
+
+If we don't want to use the immutability, then we can run the ChangeDetectorRef to detect the changes. 
+
+So, on child component, inside the ngDoCheck(), we've detected the changes and it works fine!
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/e4b31632-8ec6-4531-894a-e36cb571d921)
+
+Why ngDoCheck()? => Since it gets called up even after the default change detection has finished it's cycle. t's sort of an advanced & custom change detection!
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/e1f8b1cc-1f10-4208-933e-d1771f7d8462)
+
+Now, the actions are visible enough !
 
 
 
