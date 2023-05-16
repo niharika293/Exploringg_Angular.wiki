@@ -70,6 +70,21 @@ In onPush, change detetction will only happen under the following circumstances 
 
  - markForCheck() => marks all onPush ancestors to be checked once, either on the current or next change detection cycle. 
 
+Example -
+
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/d8443950-02c7-4284-90e0-ab0f5ec2b108)
+
+here, add action event is being fired up from parent component to child, and since this is default change detection, so we'll be able to see new actions getting added up in the list. 
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/59d4828c-db7f-454e-b46e-abb7d885f561)
+
+Now, let's change the change detection strategy to On push. 
+
+![image](https://github.com/niharika293/Exploringg_Angular/assets/40358458/2e657543-69f0-4398-bed2-89b4552b1c17)
+
+
+
 
 
 
