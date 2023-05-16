@@ -68,7 +68,7 @@ In onPush, change detetction will only happen under the following circumstances 
 
  - ApplicationRef.tick() => triggers change detection for every component in the component tree. 
 
- - 
+ - markForCheck() => marks all onPush ancestors to be checked once, either on the current or next change detection cycle. 
 
 
 
