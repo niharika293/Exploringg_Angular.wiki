@@ -6,7 +6,7 @@ https://www.youtube.com/watch?v=qt8bB84PnQs&list=PLp50dWW_m40VPvdJ7ph1CU8xnQkppn
 Q.1 What is Angular?
 Ans. Open Source, FE F/W, developed & Miantained by google. Typescript based. Exciting inbuilt features - components, pipes, stylings, services etc. 
 
-2. Current version - depends on the yeare, Every kinor release happens in 3 months, major - 6 months.
+2. Current version - depends on the yeare, Every minor release happens in 3 months, major - 6 months. Jun'23 - Angular 16 [latest]. 
 
 3. Features / Building blocks of angular -
 
